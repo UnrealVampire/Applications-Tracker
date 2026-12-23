@@ -1,0 +1,318 @@
+body,
+root,
+html{
+    margin: 0 auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #F8FAFC;
+    --bg: #f6f8fa;
+    --surface: #ffffff;
+    --surface-subtle: #f1f5f9;
+    --text: #0f172a;
+    --text-muted: #9da1a6;
+    --border: #cbd5e1;
+
+    --accent: #1d4ed8;
+    --accent-hover: #1e40af;
+    --accent-text: #ffffff;
+
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --danger-border: #fecaca;
+
+    --status-applied-bg: #eff6ff;
+    --status-applied-text: #1d4ed8;
+    --status-interview-bg: #fef3c7;
+    --status-interview-text: #92400e;
+    --status-offer-bg: #dcfce7;
+    --status-offer-text: #166534;
+    --status-rejected-bg: #f1f5f9;
+    --status-rejected-text: #475569;
+
+}
+h1{
+    margin-bottom: 0;
+}
+p{
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #64748B;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 1px solid #166534; */
+}
+main{
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width : 80%;
+    padding: 1.5rem;
+    gap: 1rem;
+    border: 1.5px solid #CBD5E1;
+    background-color: #ffffff;
+    margin-top: 2rem;
+    border-radius: 10px;
+    
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: .35rem;
+    flex: 1;
+}
+/* FIXED: Shared sizing, border, padding, and font so <input> and <select> align identically */
+.field input,
+.field select{
+    box-sizing: border-box;
+    min-width: .95rem;
+    width: 100%;
+    height: 2.4rem;
+    padding: 0 .65rem;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    font: inherit;
+    font-size: .95rem;
+    background-color: var(--surface);
+    color: var(--text);
+}
+.field label{
+    font-size: .85rem;
+    font-weight: 500;
+}
+button{
+    all: unset;
+    cursor: pointer;
+    border: 1px solid #4F46E5;
+    background-color: #4F46E5;
+    padding: .55rem;
+    border-radius: 5px;
+    color: var(--accent-text);
+    font-size: 1rem;
+}
+button:hover{
+    background-color: var(--accent-hover);
+}
+#selectoptions{
+    appearance: base-select;
+    /* ADDED: Vertically centers selected text and arrow inside the 2.4rem height */
+    align-items: center;
+}
+input{
+    all: unset;
+    box-sizing: border-box;
+    padding: .4rem .5rem;
+    border-radius: 10px;
+    border: 1px solid black;   
+}
+::placeholder{
+    font-size: .95rem;
+    color: var(--text-muted)
+}
+.filtersel{
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    align-self: flex-start;
+    margin-left: 6.1rem;
+}
+.filtersel select{
+    appearance: base-select;
+    box-sizing: border-box;
+    min-width: 9.5rem;
+    padding: .4rem .75rem;
+    justify-content: space-between;
+    border: 1px solid #CBD5E1;
+    border-radius: 5px;
+    font: inherit;
+    font-size: .95rem;
+    background-color: var(--surface);
+    color: var(--text);
+}
+#stats {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding: 0.75rem 1.25rem;
+    background-color: var(--surface);
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 500;
+    width: 81%;
+}
+.stat-pill{
+    width: 100%;
+    padding: .25rem .65rem;
+    font-size: .95rem;
+    border-radius: 5px;
+
+}
+.stat-total{
+    background-color: #CBD5E1;
+}
+.stat-applied{
+    background-color: #2563EB;
+    color: #EFF6FF;
+}
+.stat-interview{
+    background-color: #D97706;
+    color: #FEF3C7;
+}
+.stat-offer{
+    background-color: #15803D;
+    color: DCFCE7;
+}
+.stat-rejected{
+    background-color: #DC2626;
+    color: #FEE2E2;
+}
+#applist{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+    width: 85%;
+    font-size: .90rem;
+    /* border: 1px solid red; */
+    padding: 0;
+}
+#applist select{
+    appearance: base-select;
+    box-sizing: border-box;
+    min-width: 7rem;
+    padding: .4rem .75rem;
+    justify-content: space-between;
+    border: 1px solid #CBD5E1;
+    border-radius: 5px;
+    font: inherit;
+    font-size: .90rem;
+    background-color: var(--surface);
+    color: var(--text);
+    
+}
+#applist li{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: .7rem .3rem;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 5px;
+}
+.app-info{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-left: 1rem;
+}
+.app-actions{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 1rem;
+}
+.app-company{
+    font-weight: 700;
+}
+#applist button{
+    all: unset;
+    border: 2px solid #DC2626;
+    color: #DC2626;
+    padding: .2rem .5rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#applist button:hover{
+    background-color: #DC2626;
+    color: white;
+    border: 2px solid white
+}
+select::picker-icon{
+    transition: 200ms ease;
+}
+select:open::picker-icon{
+    rotate: 180deg;
+}
+select option:checked{
+    background-color: var(--danger);
+}
+@media (max-width: 600px){
+    .text p{
+        margin-bottom: .5rem;
+    }
+    .text h1{
+        margin-top: 3rem;
+    }
+    form{
+        box-sizing: border-box;
+        width: 92%;
+        padding: 1rem;
+        display: grid;
+        grid-template-columns: minmax(0,1fr);
+        align-items: end;
+        gap: 1rem .75rem;
+    }
+    #button1{
+        box-sizing: border-box;
+        height: 2.4rem;
+        padding: 0 .85rem;
+        font-size: 1rem;
+        font-weight: 600;
+        white-space: nowrap;
+        text-align: center;
+    }
+    .field label{
+        font-size: .85rem;
+    }
+    .filtersel{
+        margin: 0;
+        align-self: center;
+    }
+    #applist{
+        width: 93%;
+    }
+    #applist select{
+        box-sizing: border-box;
+        min-width: 4rem;
+        font-size: .8rem;
+    }
+    .app-info{
+        margin: .5rem;
+        flex-wrap: wrap;
+        font-size: 13px;
+    }
+    .app-actions{
+        margin-right: .5rem;
+        gap: .5rem;
+    }
+    .app-company{
+        font-weight: 600;
+    }
+    #stats{
+        width: 83%;
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+    .stat-pill{
+        width: fit-content;
+        font-size: .80rem;
+    }
+    
+}

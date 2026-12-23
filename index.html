@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications Tracker</title>
+    <link rel="stylesheet" href="index.css"> 
+</head>
+<body>
+    <main>
+        <div class="text">
+            <h1>Internship Tracker</h1>
+            <p>Apprenticeship Application Manager</p>
+        </div>
+        <form id="appform">
+            <div class="field">
+                <label for="company">Company's name</label>
+                <input id="company" type="text" placeholder="e.g Apple" required>
+            </div>
+            <div class="field">
+                <label for="city">City's name</label>
+                <input id="city" type="text" placeholder="e.g Stuttgart" required>
+
+            </div>
+            <div class="field">
+                <label for="contact">Contact info</label>
+                <input id="contact" type="text" placeholder="e.g Herr Müller or jobs.apple.com">
+            </div>
+            <div class="field">
+                <label for="selectoptions">Status</label>
+                <select name="optionstoselect" id="selectoptions">
+                    <option value="Select">Select Status</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Rejected">Rejected</option>
+                    <option value="Offer">Offer</option>
+                    <option value="Interview">Interview</option>
+                </select>
+            </div>
+            <button id="button1" type="submit">Submit Application</button>
+            
+        </form>
+        <p id="stats"></p>
+        
+        <div class="filtersel">
+            <label for="filterselect">Filter by status:</label>
+            <select name="filter" id="filterselect">
+                <option value="All">All</option>
+                <option value="Applied">Applied</option>
+                <option value="Rejected">Rejected</option>
+                <option value="Offer">Offer</option>
+                <option value="Interview">Interview</option>
+            </select>
+        </div>
+        <ul id="applist"></ul>
+
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
