@@ -207,12 +207,3 @@ filterselect.addEventListener("change", function () {
   currentfilter = filterselect.value; // Update which status we want to filter by
   renderapps();                       // Redraw the list using the new filter
 });
-
-
-// CLOCK
-// const clock = document.getElementById("clock")
-//         function updateclock(){
-//             clock.textContent = new Date().toLocaleTimeString();
-//         }
-//         updateclock()
-//         setInterval(updateclock, 1000)
